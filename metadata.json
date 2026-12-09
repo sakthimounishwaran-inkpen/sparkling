@@ -1,0 +1,6 @@
+{
+  "name": "The Route — Talent Management & Film Production",
+  "description": "The Route is a premier celebrity talent management, film production, live events, music video, and brand collaboration agency with real-time roster and production updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
